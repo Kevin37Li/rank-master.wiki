@@ -18,4 +18,5 @@
 [register]: https://github.com/Kevin37Li/rank-master/wiki/Register
 [categorical]: https://github.com/Kevin37Li/rank-master/wiki/Categorical-Search
 [search]: https://github.com/Kevin37Li/rank-master/wiki/Search-by-Name
+[ranking]: https://github.com/Kevin37Li/rank-master/wiki/Ranking
 [create]: https://github.com/Kevin37Li/rank-master/wiki/List-Creation

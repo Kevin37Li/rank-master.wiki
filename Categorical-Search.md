@@ -5,5 +5,5 @@ Users can scroll down to reveal all categories. Users can also use the horizonta
 ![image](https://user-images.githubusercontent.com/69072567/225429073-fccd2288-addb-4e25-9ec5-b29cbc80f008.png)
 
 
-Once users click on a list button, they will be brought to a page that displays information about this list. This page shows the name, id, creator, and creation date for this page. More importantly, users can view the global ranking of the list on this page. The global ranking is the aggregation of all rankings that were uploaded to the site for a particular list. There is also a button that users can click on to utilize the rank functionality to rank this list.
+Once users click on a list button, they will be brought to a page that displays information about this list. This page shows the name, id, creator, and creation date for this page. More importantly, users can view the global ranking of the list on this page. The global ranking is the aggregation of all rankings that were uploaded to the site for a particular list. There is also a button that users can click on to utilize the rank functionality to [rank this list](https://github.com/Kevin37Li/rank-master/wiki/Ranking).
 ![image](https://user-images.githubusercontent.com/69072567/225430017-e3fe6dfb-b48c-469b-8c4c-f58ffa9900da.png)

@@ -12,5 +12,10 @@
     * [List Creation][create]
 
 [home]: https://github.com/Kevin37Li/rank-master/wiki
-[installationdeployment]: https://github.com/Kevin37Li/rank-master/wiki/Installation-Deployment
+[installationdeployment]: hhttps://github.com/Kevin37Li/rank-master/wiki/Installation-&-Deployment
 [usermanual]: https://github.com/Kevin37Li/rank-master/wiki/User-Manual
+[login]: https://github.com/Kevin37Li/rank-master/wiki/Login
+[register]: https://github.com/Kevin37Li/rank-master/wiki/Register
+[categorical]: https://github.com/Kevin37Li/rank-master/wiki/Categorical-Search
+[search]: https://github.com/Kevin37Li/rank-master/wiki/Search-by-Name
+[create]: https://github.com/Kevin37Li/rank-master/wiki/List-Creation

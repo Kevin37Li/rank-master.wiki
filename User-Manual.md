@@ -1,0 +1,1 @@
+This page describes how users can use our app

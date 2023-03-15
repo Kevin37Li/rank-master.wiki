@@ -10,5 +10,5 @@ Most importantly, our search algorithm will output lists that contain any of the
 If there are no matching entries, no list would be displayed.
 ![image](https://user-images.githubusercontent.com/69072567/225434256-7746f733-0210-4bed-b697-4d6f245e371c.png)
 
-Once users click on a search entry, they will be brought to a page that displays information about this list. This page shows the name, id, creator, and creation date for this page. More importantly, users can view the global ranking of the list on this page. The global ranking is the aggregation of all rankings that were uploaded to the site for a particular list. There is also a button that users can click on to utilize the rank functionality to rank this list.
+Once users click on a search entry, they will be brought to a page that displays information about this list. This page shows the name, id, creator, and creation date for this page. More importantly, users can view the global ranking of the list on this page. The global ranking is the aggregation of all rankings that were uploaded to the site for a particular list. There is also a button that users can click on to utilize the rank functionality to [rank this list](https://github.com/Kevin37Li/rank-master/wiki/Ranking).
 ![image](https://user-images.githubusercontent.com/69072567/225435126-2cf9919c-2636-45a3-8bde-24f0b29e7106.png)

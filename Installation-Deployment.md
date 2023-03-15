@@ -1,0 +1,1 @@
+This page describes the steps for installation & deployment of RankMaster.

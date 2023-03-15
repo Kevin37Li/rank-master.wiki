@@ -8,6 +8,7 @@ All users should be able to find list templates via categorical search or name s
 
 Registered users have the ability to create lists that they can rank or let other people rank.
 
+Features of Rank Master:
 * [Login][login]
 * [Register][register]
 * Basic Activities
